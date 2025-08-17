@@ -1,0 +1,5 @@
+export SCHOOLDB_CONN="server=localhost;port=3306;database=SchoolDB;user=root;password=<password>"
+
+dotnet ef dbcontext scaffold "server=localhost;port=3306;database=SchoolDB;user=root;password=<password>" Pomelo.EntityFrameworkCore.MySql -o Models --force
+
+dotnet ef dbcontext scaffold "server=localhost;port=3306;database=SchoolDB;user=root;password=<password>" Pomelo.EntityFrameworkCore.MySql -o Models --context SchoolDbContext --no-onconfiguring --force

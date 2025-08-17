@@ -1,0 +1,13 @@
+using var context = new SchoolDbContext(optionsBuilder.Options);
+
+var newStudent = new Student
+{
+    Name = "adolf mathebula",
+    Age = 90
+};
+
+context.Students.Add(newStudent);
+
+context.SaveChanges();
+
+Console.WriteLine($"Added student: {newStudent.Name} with Id {newStudent.Id}");
